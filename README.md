@@ -1,7 +1,7 @@
 # Chris Love
 ## CS Major at Layola Marymount University
-## Current Classes: Algorithms and Graphics
-## Currently working on: Final Project for web development! 
+## Current Classes: Summer break!
+## Currently working on: Research projects for SURP at LMU! 
 ## If you want a sample of my current work, take a look at the Recommendinator or Graphics repositories!
 
 <!--
