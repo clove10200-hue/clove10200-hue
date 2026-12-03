@@ -1,8 +1,8 @@
 # Chris Love
 ## CS Major at Layola Marymount University
-## Current Classes: Summer break!
-## Currently working on: Research projects for SURP at LMU! 
-## If you want a sample of my current work, take a look at the Recommendinator or Graphics repositories!
+## Current Classes: Senior Project - Recall, an application to help teachers create and distribute flashcards
+## Currently working on: Scheduling research with Kubishi Researhc Group! 
+## If you want a sample of my current work, take a look at my current work with Kubishi Research Group's SAGA repository!
 
 <!--
 **clove10200-hue/clove10200-hue** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
