@@ -1,7 +1,7 @@
 # Chris Love
 ## CS Major at Layola Marymount University
 ## Current Classes: Senior Project - Recall, an application to help teachers create and distribute flashcards
-## Currently working on: Scheduling research with Kubishi Researhc Group! 
+## Currently working on: Scheduling research with Kubishi Research Group! 
 ## If you want a sample of my current work, take a look at my current work with Kubishi Research Group's SAGA repository!
 
 <!--
